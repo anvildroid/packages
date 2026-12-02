@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Tue, 01 Dec 2026 16:30:38 +0000
+Date: Wed, 02 Dec 2026 01:35:24 +0000
 Description: AnvilDroid — Waydroid manager for Linux
 Label: AnvilDroid
 Origin: AnvilDroid
 Suite: stable
 MD5Sum:
- a8ddfc53578cac2030c9718eefe24920              199 Release
- c1e57318b88d66b72c8a9768d8fe2c25             3423 main/binary-amd64/Packages
- b26322b9c024af3996fd9fe12cf9ab25              943 main/binary-amd64/Packages.gz
+ 69776eecc5a7bcbe9efa1f1abe966120              199 Release
+ 1c049b02ba06a56972a2a02d1a1dfd4c             3421 main/binary-amd64/Packages
+ 87837164747a6c262d0b2ce0c3113227              946 main/binary-amd64/Packages.gz
 SHA1:
- 2d3aae28fe8fe609c2c08c006252cd6faac16314              199 Release
- 780dc7acc205c5c19bc9041c7634459da3aefd87             3423 main/binary-amd64/Packages
- 2b74d1625da7dbdef6756e3a2e59e7279c718e2e              943 main/binary-amd64/Packages.gz
+ 75eb1babe8fdd5b4969720ae7ad22b96f5676263              199 Release
+ 1391cb4e09536eafc7b348fbad8aee984fe6280c             3421 main/binary-amd64/Packages
+ 53df78334040240c8254ece59115f91409e08f31              946 main/binary-amd64/Packages.gz
 SHA256:
- 3550a43112f29fdae4f987a0bfe7b447e817ad019bee7905cf331794fb104837              199 Release
- 816b4bdd786ea4df22edac38ee210b85346517a803b11a7cfef4214a01f2cc54             3423 main/binary-amd64/Packages
- 787caab7e1e5c3a0152afa3d8596b362f7e867c26fdcda65dd2631d4339568d2              943 main/binary-amd64/Packages.gz
+ a0ca4800861c4a74d6983c1cca43b11d28b8edb68c3816e9193a7b4ed3e3aa1f              199 Release
+ f3416d4a72836d1de41dce7625323625fd09eabaeaedc634fcc3752359178a66             3421 main/binary-amd64/Packages
+ 6eddffc78b602155334ed4017417f3cf171cdf883c1d6a4573a093239919f5c9              946 main/binary-amd64/Packages.gz
 SHA512:
- b2cc37077073bc19cfbf057a9c88f7e22bbd0d14bfaebe060a4ace4994ed25fe877179eb2c83482965a3793876243f7deb1a9178f2f199b67931fed4cac87cbf              199 Release
- 2670364d7bc54f6ecc8cf28099eed918565e179ed8bffaecd644783b2c953a1a9e9b3f58853e57302b9e9e4eee4cbd571a5953aa157d64a79520f78a1664ea57             3423 main/binary-amd64/Packages
- 0a3a123b39dc123a79dc7a4f4f7ffe52807e54899a612bfb23a6068c7cfef9a1c52e5a1af77e1ee6d05149f08c0c5dcc6414ceb2fadf4497438e61193ed8c703              943 main/binary-amd64/Packages.gz
+ d34d5bda5b8df9963c84eb57292d960281cee242182a9deb9be00515afde2d0cceaca0681393d7bb90eaf16782ba5fed217ef822471a6ca99688a81efc39a9d4              199 Release
+ f197e2b67602a069aa7ff8b216caa0edcef2b798b8fdce7d8016e4e2f3aafc3f198583b8cbc43cd464b90067240022fdebb812a43a0c3b6718cc50d15a0e19b0             3421 main/binary-amd64/Packages
+ 9b90cc5dc8c65e337a13e0ec41ba263d36cc0a796cd358d812aeeff39d1cb13ec8f5b1b8e9ebce617bdeca251e29c5353093fedbe9b60b160661033e318b5435              946 main/binary-amd64/Packages.gz
